@@ -1,0 +1,13 @@
+{
+  "name": "yake",
+  "description": "Sharath's private Claude Code marketplace: the Yake software factory.",
+  "owner": { "name": "Sharath Chikkanna" },
+  "plugins": [
+    {
+      "name": "factory",
+      "source": "./plugins/factory",
+      "description": "Story-to-PR software factory: spec-interrogator, test-engineer, implementer, walker and reviewer agents, the /build workflow, and hooks that stop agents editing their own definition of correct.",
+      "version": "0.1.0"
+    }
+  ]
+}
