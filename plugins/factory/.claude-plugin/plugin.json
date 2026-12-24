@@ -1,7 +1,7 @@
 {
   "name": "factory",
   "displayName": "Yake Software Factory",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Hand over one story, get back a reviewed PR with evidence. Agents test first, implement, walk the app in a browser and review; you approve criteria and merge.",
   "author": { "name": "Sharath Chikkanna" }
 }

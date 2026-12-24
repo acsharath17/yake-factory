@@ -21,7 +21,8 @@ If `factory.yaml` is missing, stop and tell the human this repo has no factory a
 2. If it returns questions, put them to the human exactly as numbered, with its suggested answers. Pass the answers back to the spec-interrogator. Repeat until it writes `plans/$ARGUMENTS/criteria.md`.
 3. Show the human the criteria (a short list: test name and one line each) and ask them to approve. To approve, the human runs:
    `! bash .factory/approve.sh plans/$ARGUMENTS/criteria.md`
-   Do not approve on their behalf and do not continue until the file's front matter says `status: approved`. If they ask for changes, send them to the spec-interrogator.
+   or, from anywhere including their phone, comments `/approve plans/$ARGUMENTS/criteria.md` on the issue (the project's approve workflow commits it to the story branch; then `git pull` the branch).
+   Push the branch first so the comment route can find it. Do not approve on their behalf and do not continue until the file's front matter says `status: approved`. If they ask for changes, send them to the spec-interrogator.
 
 ## 2. Failing tests
 Call the **test-engineer** agent. Check its result: a commit exists, and every new test failed for the right reason. If not, send it back once with the problem; if it still fails, escalate to the human.

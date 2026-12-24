@@ -2,9 +2,9 @@
 
 A Claude Code plugin, published from this repo as a private marketplace. Hand over one story (a GitHub issue) and get back a pull request that agents have already tested, walked in a browser, reviewed and fixed. You approve the criteria and merge every PR yourself.
 
-The full design is the [Software Factory plan](https://claude.ai/artifact/X9FY8dahcsPAJWydUxkN6F). This repo is **v0.1.0, the smallest core** from that plan's "How to start", step 1.
+The full design is the [Software Factory plan](https://claude.ai/artifact/X9FY8dahcsPAJWydUxkN6F). This repo is **v0.1, the smallest core** from that plan's "How to start", step 1.
 
-## What is in v0.1.0
+## What is in v0.1
 
 | Part | Files |
 | --- | --- |
@@ -67,7 +67,7 @@ protected:
 /factory:build 14
 ```
 
-The two gates are yours: approve the criteria by running `! bash .factory/approve.sh plans/14/criteria.md`, then review and merge the PR.
+The two gates are yours: approve the criteria by running `! bash .factory/approve.sh plans/14/criteria.md` (or comment `/approve plans/14/criteria.md` on the issue, if the project has the approve workflow), then review and merge the PR.
 
 ## Develop the plugin
 
